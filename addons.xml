@@ -497,7 +497,7 @@ v3.0.0 (2024-04-17)
 </addon>
 <addon id="plugin.video.filteredmovies"
        name="Filtered Movies"
-       version="1.6.1"
+       version="1.6.2"
        provider-name="forbxy">
 
     <requires>
